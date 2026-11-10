@@ -95,13 +95,13 @@ B.A. in Psychology (Minor: Spanish)
 ::: pub-list
 -   **Mesquiti, S.**, Stade, E. C., Hull, T. D., & Nook, E. C. (Under Revision). The Meaning of "I": Semantic Self-Representation Tracks Internalizing Symptoms Within and Across Persons in Psychotherapy. *Proceedings of the National Academy of Sciences*. [DOI](https://doi.org/10.31234/osf.io/dngrh_v1)
 -   Sahi, R. S., **Mesquiti, S.**, Hull, T. D., Vine, V., & Nook, E. C. (Under Revision). Affect labeling is linked with better mental health in psychotherapeutic conversations. *Nature Mental Health*.
--   **Mesquiti, S.**, Carey, R. M., Daw, N., & Nook, E. C. (Submitted). Investigating Racial Equity of Psycholinguistic Measures of Mental Health. [DOI](https://doi.org/10.31234/osf.io/fhbj7_v1)
+-   **Mesquiti, S.**, Carey, R. M., Daw, N., & Nook, E. C. (Under Review). Investigating Racial Equity of Psycholinguistic Measures of Mental Health. [DOI](https://doi.org/10.31234/osf.io/fhbj7_v1)
+-   Huang, E., Whiting, C., **Mesquiti, S.**, Baran, S. S., & Nook, E. C. (Under Review). Linguistic markers of self-representation reflect daily emotional experiences in an expressive writing study.
 :::
 
 ### Works in Progress
 
 ::: pub-list
--   Huang, E., Whiting, C., **Mesquiti, S.**, Baran, S. S., & Nook, E. C. (In Preparation). Linguistic markers of self-representation reflect daily emotional experiences in an expressive writing study.
 -   Kang, Y., **Mesquiti, S.** & Falk, E. B. (in prep). The Effect of Compassion Training on Emotional Support Giving.
 :::
 
